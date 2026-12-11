@@ -1,0 +1,13 @@
+<Experiences><List>
+	<Experience Name="PanGu_XueMai">
+		<DisplayName>体修传承</DisplayName>
+		<Desc>你在逃亡的路上遇到了一个神秘人，他教给你了四种体修功法。</Desc>
+		<Point>1</Point>
+		<Gongs>
+			<li>Body_Gong_1</li>>
+			<li>Body_Gong_2</li>>
+			<li>Body_Gong_3</li>>
+			<li>Body_Gong_5</li>
+		</Gongs>
+	</Experience>
+</List></Experiences>
